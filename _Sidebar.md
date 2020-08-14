@@ -1,9 +1,8 @@
 * **Primeiros Passos**
   * sfdsfsf
 * **Testando Localmente**
-  * [Postman](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_postman)
-  * [Pagekite](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_pagekite)
   * [Ngrok](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_ngrok)
+  * [Pagekite](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_pagekite)
 * **Deploy**
   * [Criando imagem Docker](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/imagem_docker)
   * [Configurando projeto GCP e subindo aplicação](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/gcp)
