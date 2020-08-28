@@ -1,5 +1,3 @@
-# Baixando e configurando projeto
-
 Abra o `Eclipse` e selecione o menu `File/Import`. Na Caixa de diálogo selecione `Git/Projects from Git` e clique em `Next >`.
 
 ![](https://github.com/smart-pucrs/Homer/tree/master/resources/images/import1.png)
