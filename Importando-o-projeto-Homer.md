@@ -1,6 +1,7 @@
 Abra o `Eclipse` e selecione o menu `File/Import`. Na Caixa de diálogo selecione `Git/Projects from Git` e clique em `Next >`.
 
-![](Homer/resources/images/import1.png)
+![](https://github.com/smart-pucrs/Homer/tree/master/resources/images/import1.png)
+
 
 Selecione a opção `Clone URI` e clique em `Next >` novamente. 
 
