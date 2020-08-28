@@ -1,1 +1,1 @@
-em desenvolvimento..
+em desenvolvimento..Criando intenções das funcionalidades do Homer e configurando fulfillment no Dialogflow
