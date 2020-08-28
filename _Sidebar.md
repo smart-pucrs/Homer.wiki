@@ -1,5 +1,5 @@
 * **Primeiros Passos**
-  * sfdsfsf
+  * [Importando o projeto Homer](https://github.com/smart-pucrs/Homer/wiki/Importando-o-projeto-Homer)
 * **Testando Localmente**
   * [Ngrok](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_ngrok)
   * [Pagekite](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki/local_pagekite)
