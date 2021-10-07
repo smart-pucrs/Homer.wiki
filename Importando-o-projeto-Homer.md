@@ -1,22 +1,22 @@
-Abra o `Eclipse` e selecione o menu `File/Import`. Na Caixa de diálogo selecione `Git/Projects from Git` e clique em `Next >`.
+Open `Eclipse` and select the menu `File/Import`. In the Dialog box select `Git/Projects from Git` and click `Next >`.
 
 ![](/resources/images/import1.png?raw=true)
 
 
-Selecione a opção `Clone URI` e clique em `Next >` novamente. 
+Select option `Clone URI` and click in `Next >` again. 
 
 ![](/resources/images/import2.png?raw=true)
 
-Em `URI` coloque o link: https://github.com/smart-pucrs/Homer.git e clique em `Next >`.
+In `URI` to inform link: https://github.com/smart-pucrs/Homer.git and click in `Next >`.
 
 ![](/resources/images/import3.png?raw=true)
 
-Selecione `master` e clique em `Next >`. Escolha o diretório onde o projeto será salvo e clique em `Next >`.
+Select `master` and click in `Next >`. Choose the directory where the project will be saved and click on `Next >`.
 
 ![](/resources/images/import4.png?raw=true)
 
-Clique em `Finish`.
+Click in `Finish`.
 
-O eclipse pode levar alguns instantes para conseguir sincronizar as dependencias do Gradle, enquanto estiver sincronizando você verá a informação na barra inferior do eclipse. As vezes o projeto não reconhece alguma biblioteca, então para isso pode-se dar um refresh no gradle clicando com o botão direito no projeto Homer após em  `gradle` e `refresh Gradle project`. 
+The eclipse may take a few moments to be able to sync Gradle's dependencies, while it's syncing you'll see the information in the bottom bar of the eclipse. Sometimes the project doesn't recognize a library, so you can refresh the gradle by right-clicking on the Homer project after clicking on  `gradle` and `refresh Gradle project`. 
 
 ![](/resources/images/refreshgradle.png?raw=true)
