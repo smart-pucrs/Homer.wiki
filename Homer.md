@@ -8,7 +8,7 @@ You will need to have installed on your computer:
 
 * [Java SE 8](https://www.oracle.com/br/java/technologies/javase/javase-jdk8-downloads.html)
 
-* [Eclipse - Oxygen ou superior](https://www.eclipse.org/downloads/)
+* [Eclipse - Oxygen or superior](https://www.eclipse.org/downloads/)
 
 * [JaCaMo](http://jacamo.sourceforge.net/eclipseplugin/tutorial/)
  
