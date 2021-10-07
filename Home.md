@@ -1,8 +1,8 @@
 Welcome to the Homer wiki!
 
-Na sua direita você encontrará os tópicos abordados por aqui.
+On your right you will find the topics covered here.
 
-Você precisará ter instalado em seu computador:
+You will need to have installed on your computer:
 
 * [Git](https://git-scm.com/downloads)
 
@@ -17,4 +17,4 @@ Você precisará ter instalado em seu computador:
 * [SDK GCP](https://cloud.google.com/appengine/downloads)
 
 
-Essa Wiki foi baseada em [Git](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki), criado por [Débora Elgelmann](https://github.com/DeboraEngelmann).
+This Wiki was based on [Git](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki), created by [Débora Elgelmann](https://github.com/DeboraEngelmann).
