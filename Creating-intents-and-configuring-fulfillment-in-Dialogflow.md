@@ -1,4 +1,4 @@
-# Creating intention and configuring fulfillment in Dialogflow
+# Creating intents and configuring fulfillment in Dialogflow
 
 Create a new intention in your Dialogflow chatbot, enter the name of `Call Jason Agent` create some `Training phrases` for example:
 
