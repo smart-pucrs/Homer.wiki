@@ -18,7 +18,14 @@ Now, we can use one of the training phrases registered in our intention to check
 ![](/figs/figure3.png)
 
 
+To use Homer's main features you must add the following intents into Dialogflow. For each one do you have to enable the webhook.
 
+- Get Objects In The Scene
+- Get specific object
+- check light
+- Day forecast
+- About Sun
+- Changed Place
 
 
 
