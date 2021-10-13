@@ -6,7 +6,7 @@ You will need to have installed on your computer:
 
 * [Git](https://git-scm.com/downloads)
 
-* [Java SE 8](https://www.oracle.com/br/java/technologies/javase/javase-jdk8-downloads.html)
+* [Java SE 8 and JDK 11](https://www.oracle.com/br/java/technologies/javase/javase-jdk8-downloads.html)
 
 * [Eclipse - Oxygen or superior](https://www.eclipse.org/downloads/)
 
@@ -17,4 +17,4 @@ You will need to have installed on your computer:
 * [SDK GCP](https://cloud.google.com/appengine/downloads)
 
 
-This Wiki was based on [Git](https://github.com/DeboraEngelmann/helloworld_from_jason/wiki), created by [Débora Elgelmann](https://github.com/DeboraEngelmann).
+This Wiki was based on [Git](https://github.com/smart-pucrs/Dial4JaCa/wiki), created by [Débora Elgelmann](https://github.com/DeboraEngelmann).
